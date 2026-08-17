@@ -1,0 +1,65 @@
+{
+    "desglose_apps": {
+        "code.exe": {
+            "segundos": 9,
+            "es_web": 0
+        },
+        "brave.exe": {
+            "segundos": 17,
+            "es_web": 0
+        },
+        "google.com": {
+            "segundos": 1,
+            "es_web": 1
+        },
+        "explorer.exe": {
+            "segundos": 4,
+            "es_web": 0
+        },
+        "navegador_web": {
+            "segundos": 2,
+            "es_web": 1
+        },
+        "spotify.com": {
+            "segundos": 14,
+            "es_web": 1
+        }
+    },
+    "uso_por_hora": {
+        "11": {
+            "code.exe": {
+                "segundos": 9,
+                "es_web": 0
+            },
+            "brave.exe": {
+                "segundos": 1,
+                "es_web": 0
+            },
+            "google.com": {
+                "segundos": 1,
+                "es_web": 1
+            }
+        },
+        "16": {
+            "explorer.exe": {
+                "segundos": 4,
+                "es_web": 0
+            },
+            "brave.exe": {
+                "segundos": 16,
+                "es_web": 0
+            },
+            "navegador_web": {
+                "segundos": 2,
+                "es_web": 1
+            },
+            "spotify.com": {
+                "segundos": 14,
+                "es_web": 1
+            }
+        }
+    },
+    "fecha_actual": "17-08-2026",
+    "hora_actual_memoria": "16",
+    "avisos_emitidos": []
+}

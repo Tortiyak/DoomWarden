@@ -1,0 +1,12 @@
+{
+    "tema": "System",
+    "idioma_ia": "Español",
+    "estrictez_ia": 3,
+    "tono_ia": "Sarcástico",
+    "minimizar_bandeja": false,
+    "metas_texto": "",
+    "desactivar_ia_matutina": false,
+    "avisos_minutos": [
+        10
+    ]
+}
